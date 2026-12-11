@@ -6,7 +6,7 @@ An **unofficial** Stream Deck plugin that controls the Apple Music app on Window
 
 ## Install
 
-1. Download `com.spud.applemusic.streamDeckPlugin` from the [latest release](https://github.com/jeremyp15/streamdeck-apple-music/releases/latest) (it's also in [`dist/`](dist/)).
+1. Download `com.spud.applemusic.streamDeckPlugin` from the [latest release](https://github.com/SpudStateUSA/streamdeck-apple-music/releases/latest) (it's also in [`dist/`](dist/)).
 2. Double-click it. Stream Deck installs the plugin and adds a **Music Controls** category to the actions list.
 3. Drag the actions you want onto your keys or dials.
 
